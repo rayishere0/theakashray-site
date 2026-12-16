@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IGI 2 Recompilation Marked Complete | Devlog</title>
+<meta name="description" content="The IGI 2 Android recompilation reached 100% on the author's call: 19,497 functions rebuilt and all 19 missions device-tested at smoke depth. What that does and does not prove.">
+<link rel="canonical" href="https://theakashray.com/devlog/igi2-recomp-complete.html">
+<meta property="og:title" content="IGI 2 Recompilation Marked Complete | Devlog">
+<meta property="og:description" content="The IGI 2 Android recompilation reached 100% on the author's call: 19,497 functions rebuilt and all 19 missions device-tested at smoke depth. What that does and does not prove.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://theakashray.com/devlog/igi2-recomp-complete.html">
+<link rel="stylesheet" href="../assets/style.css">
+<!-- AdSense: after approval, paste the AdSense code snippet here.
+     Replace ca-pub-XXXXXXXXXXXXXXXX with the real publisher ID.
+     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html">PROJECT IGI <span>ANDROID</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main" id="main-nav" aria-label="Main">
+        <a href="../index.html">Home</a>
+        <a href="../igi1.html">IGI 1</a>
+        <a href="../igi2.html">IGI 2</a>
+        <a href="../jsf.html">JSF</a>
+        <a href="../guides/install.html">Install guide</a>
+        <a href="../guides/faq.html">FAQ</a>
+        <a href="../devlog/index.html">Devlog</a>
+        <a href="../about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section><div class="wrap"><article>
+  <p class="eyebrow">Devlog · IGI 2</p>
+  <h1>IGI 2 recompilation marked complete</h1>
+  <p class="meta">16 December 2026 · by Ray</p>
+
+  <p>On 15 December I marked the IGI 2 Android recompilation 100% done. That was my call as the
+  author, and this post is the record of what sits behind the number — including the parts that
+  are not proven, because a percentage without its limits is marketing, not engineering.</p>
+
+  <h2>The numbers</h2>
+  <ul>
+    <li>19,497 functions rebuilt from the retail 1.0 executable: 13,653 lifted bodies and 5,844
+    alias stubs, covering 745,639 x86 instructions.</li>
+    <li>242 of 242 imported Windows/DirectX functions implemented in the host layer.</li>
+    <li>33 distinct errors found and fixed during the device-testing phase.</li>
+    <li>About 14,300 lines of hand-written host code: renderer, touch controls, menus, audio,
+    first-run flow.</li>
+    <li>Final APK around 15.8 MB, containing no game data.</li>
+  </ul>
+
+  <h2>What was actually tested</h2>
+  <p>A trap matrix ran every mission — 11 to 17, 21 to 26 and 31 to 36 — plus the configuration,
+  graphics and credits screens and a death-and-restart cycle, checking that no unimplemented code
+  path was touched. Menus, cheats (including infinite health and mission unlock), control
+  customisation, save and load, cutscene skipping and the first-run flow were exercised on real
+  phones: a Realme P1 5G and a Moto G57 Power.</p>
+
+  <h2>What "100%" does not mean</h2>
+  <ul>
+    <li>It is not a full human playthrough. Mission testing was smoke-depth: load, run, verify.
+    Completing every mission by hand is still ahead.</li>
+    <li>First-run file copying was proven with a shell copy, not yet through every phone's file
+    manager.</li>
+    <li>Performance tuning is deliberately left for later; the goal was correctness first.</li>
+    <li>The map computer works, but its cursor calibration is parked, not perfect.</li>
+  </ul>
+    <!-- Ad slot reserved: insert one AdSense display unit here after approval.
+         Keep it away from download buttons and navigation. -->
+    <div class="ad-slot" aria-hidden="true"></div>
+  <p>The route mattered as much as the result. The project began as a static decompilation and
+  pivoted to static recompilation of the retail executable, the same approach that worked for the
+  IGI 1 port. The decompilation tree remains useful as an address and field map, but the shipping
+  build runs the game's own logic, translated.</p>
+  <p>Next steps are covered in the following posts: multi-version support, release hardening, and
+  the small things device testing keeps finding.</p>
+</article></div></section>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h4>Projects</h4>
+        <nav aria-label="Projects">
+          <a href="../igi1.html">Project IGI Android port</a>
+          <a href="../igi2.html">IGI 2 Android recompilation</a>
+          <a href="../jsf.html">Joint Strike Fighter port</a>
+          <a href="../devlog/index.html">Devlog</a>
+        </nav>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <nav aria-label="Help">
+          <a href="../guides/install.html">Install guide</a>
+          <a href="../guides/faq.html">FAQ</a>
+          <a href="../contact.html">Contact</a>
+        </nav>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <nav aria-label="Site">
+          <a href="../about.html">About</a>
+          <a href="../privacy.html">Privacy policy</a>
+          <a href="../terms.html">Terms &amp; disclaimer</a>
+        </nav>
+      </div>
+      <div>
+        <h4>Community</h4>
+        <nav aria-label="Community">
+          <a href="https://whatsapp.com/channel/0029VbE9jSDL7UVXv9On0u0g" rel="noopener">WhatsApp channel</a>
+          <a href="https://discord.gg/hSyz7KWZrg" rel="noopener">Discord server</a>
+        </nav>
+      </div>
+    </div>
+    <p class="disclaimer">Unofficial fan project. Not affiliated with, endorsed by, or connected to
+    Innerloop Studios, Codemasters, or any rights holder. No game data is provided on this site:
+    you must supply files from your own legally obtained copy of each game. Game names are used
+    only to identify the projects these ports are compatible with.</p>
+    <p class="disclaimer">&copy; <span id="year">2026</span> Ray. Port code and site text are the author's own work.</p>
+  </div>
+</footer>
+<script src="../assets/main.js" defer></script>
+</body>
+</html>

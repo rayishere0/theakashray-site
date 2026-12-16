@@ -1,0 +1,5 @@
+# TODO (Ray): after AdSense approval, replace this whole file with the single
+# line Google gives you, using your real publisher ID. It will look like:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# Do not invent a publisher ID. Until then this file intentionally contains
+# no authorised seller line.
