@@ -100,3 +100,8 @@ footer.site{border-top:1px solid var(--line);background:var(--bg2);padding:40px 
   nav.main.open{display:flex}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Embedded gameplay video */
+figure.video{margin:0 0 28px}
+figure.video video{display:block;width:100%;height:auto;background:#000;border:1px solid var(--line);border-radius:var(--radius)}
+figure.video figcaption{color:var(--muted);font-size:.92rem;margin-top:10px}
