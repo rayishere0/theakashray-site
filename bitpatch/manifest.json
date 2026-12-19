@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0",
+  "channel": "bitpatch",
+  "updated": "2026-12-19",
+  "minRetailVersion": "1.0",
+  "pack": {
+    "status": "hosted",
+    "name": "BitPatch data pack",
+    "version": "1.0",
+    "url": "https://theakashray.com/bitpatch/bitpatch-data-1.0.zip",
+    "sha256": "0e79019da3fac2a050d1b073c7be61df221097aa25db6c4c96b3df02727a1e48",
+    "size": 15846443,
+    "format": "zip",
+    "install": "Extract over the IGI 2 game folder, preserving paths (config.qvm, LANGUAGE/, MENUSYSTEM/, MISSIONS/, WEAPONS/). Data files only: no BitPatch.dll, no wsock32.dll, no dgVoodoo."
+  },
+  "apk": {
+    "status": "placeholder-not-hosted",
+    "available": false,
+    "package": "com.innerloop.igi2",
+    "versionCode": null,
+    "versionName": null,
+    "url": null,
+    "sha256": null,
+    "size": null,
+    "referenceBuild": {
+      "note": "Latest signed multi-version APK known at prep time. Not hosted here and not downloadable from this manifest; hash/size are for identification only and must be re-verified against the exact file before any upload.",
+      "file": "igi2-mpbitpatch-final-signed.apk",
+      "sha256": "ad628ce543d6d65c0f67eb5b7daa8350f722d31b014e5bd4a3a6ee1db35d0a6a",
+      "size": 39729817
+    },
+    "parts": [
+      {
+        "index": 1,
+        "status": "placeholder-not-uploaded",
+        "url": "https://theakashray.com/bitpatch/igi2.apk.part1",
+        "sha256": null,
+        "size": null
+      },
+      {
+        "index": 2,
+        "status": "placeholder-not-uploaded",
+        "url": "https://theakashray.com/bitpatch/igi2.apk.part2",
+        "sha256": null,
+        "size": null
+      }
+    ],
+    "reassembly": "Planned only, nothing uploaded yet: the ~39.7 MB APK exceeds the Cloudflare Pages 25 MiB single-asset limit, so it cannot be one static file here. Options: (a) split into parts under 25 MiB each (two parts suffice), download all parts, concatenate in index order (part1 then part2), verify the whole-file sha256 and size above before installing; or (b) host the single APK on Cloudflare R2 (or another file host) and set apk.url to that address. Until one of those is done and the hashes/sizes/versionCode in this manifest are filled in from the exact uploaded file, clients must treat the APK as unavailable."
+  },
+  "notes": [
+    "Static update manifest for BitPatch data on the IGI 2 Android recomp. Fetch this file first, then download the pack and verify its sha256 and size before extracting.",
+    "The pack contains data files only (QVM scripts and .res archives). The Windows BitPatch.dll / wsock32.dll and dgVoodoo are deliberately excluded: the Android build does not load them.",
+    "Retail 1.0 is the device-proven combination with this data. Retail 1.3 with BitPatch data is not yet device-proven.",
+    "No game data beyond this mod data pack is hosted here; users supply their own legally obtained IGI 2 copy.",
+    "APK fields are placeholders (available: false). Do not attempt an APK download from this manifest until status changes to hosted."
+  ]
+}

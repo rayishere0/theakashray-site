@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>BitPatch update files — IGI 2 for Android</title>
+<meta name="description" content="Static update files for BitPatch data on the IGI 2 Android recompilation: update manifest and data pack.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html">PROJECT IGI <span>ANDROID</span></a>
+    <nav class="main" id="main-nav" aria-label="Main">
+        <a href="../index.html">Home</a>
+        <a href="../igi2.html">IGI 2</a>
+        <a href="../guides/install.html">Install guide</a>
+        <a href="../guides/faq.html">FAQ</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <p class="eyebrow">IGI 2: Covert Strike · BitPatch</p>
+  <h1>BitPatch update files</h1>
+  <p class="lede">Static files the IGI 2 Android build uses to check for BitPatch
+  data updates. There is nothing to install from this page by hand — the game
+  reads the manifest, downloads the data pack, and verifies it before applying.</p>
+</div></section>
+
+<section><div class="wrap"><article>
+  <h2>Files</h2>
+  <ul>
+    <li><a href="manifest.json">manifest.json</a> — the update manifest: pack
+    version, download address, SHA-256 hash and size, plus APK update fields.</li>
+    <li><a href="bitpatch-data-1.0.zip">bitpatch-data-1.0.zip</a> — BitPatch
+    v1.0 data files only (about 15 MB): menu, language, weapon and multiplayer
+    sound data. No Windows DLLs — the Android build does not load them.</li>
+  </ul>
+  <h2>What you need</h2>
+  <ul>
+    <li>Files from your own legally obtained copy of IGI 2 (retail 1.0 is the
+    tested combination). No retail game data is hosted here.</li>
+    <li>The APK itself is not hosted on this site yet: at roughly 40 MB it is
+    larger than a single static file here allows, so the manifest marks it
+    unavailable until it is hosted in parts or on object storage.</li>
+  </ul>
+  <p>Back to <a href="../igi2.html">IGI 2 for Android</a>.</p>
+</article></div></section>
+</main>
+</body>
+</html>
