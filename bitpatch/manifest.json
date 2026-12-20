@@ -3,10 +3,10 @@
   "channel": "stable",
   "apk": {
     "package": "com.rayishere0.igi2.bitpatch",
-    "versionCode": 2,
-    "url": "https://downloads.theakashray.com/bitpatch/igi2-bitpatch-signed.apk",
-    "sha256": "b7734c797ba82d6b07de4c98cce9cfce2d4356e615db7277f9b735cf4e0f2616",
-    "size": 83614523
+    "versionCode": 13,
+    "url": "https://downloads.theakashray.com/bitpatch/igi2-bitpatch-universal-v1.12-signed.apk",
+    "sha256": "fc920bcc819798dee1b68250fee26c4aff4683a5a0ac5dd140bbbda3b11cd9cf",
+    "size": 83716923
   },
   "data": {
     "version": "1.0.0",

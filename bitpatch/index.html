@@ -43,10 +43,20 @@
   <ul>
     <li>Files from your own legally obtained copy of IGI 2 (retail 1.0 is the
     tested combination). No retail game data is hosted here.</li>
-    <li>The BitPatch APK itself (roughly 40 MB) is hosted on
+    <li>The BitPatch APK itself (roughly 84 MB) is hosted on
     downloads.theakashray.com; the manifest points the game at it and the
     download is verified by hash before installing.</li>
   </ul>
+  <h2>Mods folder</h2>
+  <p>The retail app creates <code>Android/data/com.innerloop.igi2/files/mods/</code>.
+  Put each mod in its own folder, for example <code>mods/BitPatch/</code>, with the
+  mod files inside at the same paths as the game files, plus the mod DLLs if it has
+  any. Mods apply in folder-name order; rename a folder to
+  <code>&lt;name&gt;.disabled</code> or put an empty <code>disabled.txt</code> inside
+  it to turn it off, then restart the app. Windows DLLs are never run: known
+  BitPatch DLLs turn on the built-in BitPatch multiplayer behaviour, and unknown
+  DLLs are reported as unsupported and ignored. There is no Load BitPatch
+  downloader in the retail menu any more.</p>
   <p>Back to <a href="../igi2.html">IGI 2 for Android</a>.</p>
 </article></div></section>
 </main>
